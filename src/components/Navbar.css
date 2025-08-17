@@ -1,0 +1,22 @@
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* 縦軸の真ん中 */
+  background-color: #efa255; /* 背景色 */
+  height: 50px; /* 高さ */
+  gap: 45px; /* アイテム間のスペース */
+}
+
+nav a {
+  color: #fff; /* テキストの色 */
+  text-decoration: none; /* 下線を消す */
+  font-weight: bold; /* 太字 */
+  transition: all 0.3s; /* ホバー時のアニメーション */
+}
+nav a:hover {
+  color: cadetblue; /* ホバー時のテキスト色 */
+}
+
+nav a svg {
+  margin-right: 5px;  /* アイコンとテキストの間のスペース */
+}

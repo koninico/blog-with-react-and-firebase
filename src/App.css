@@ -1,0 +1,4 @@
+#root {
+  min-height: 100vh; /* 画面全体の高さを確保 */
+  background-color: #c1eded; /* 背景色を確実に適用 */
+}
